@@ -1,3 +1,7 @@
+![License](https://img.shields.io/badge/License-MIT-green)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.11.0-red)
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![CI](https://github.com/suryansh-1234/NeuralNetworkTraining/actions/workflows/ci.yml/badge.svg)
 NeuralNetworkTraining
 
 Independent neural network experiments built with PyTorch.
